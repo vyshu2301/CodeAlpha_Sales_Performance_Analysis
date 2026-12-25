@@ -43,6 +43,7 @@ CodeAlpha_Data_Visualization/
 │
 ├── notebooks/
 │   └── sales_analysis.py
+│   └── eda_analysis.py
 │
 ├── charts/
 │   ├── product_sales.png
